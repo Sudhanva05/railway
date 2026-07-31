@@ -1,15 +1,24 @@
-Python
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
 
-Node
-
-VS Code
-
+# Virtual Environments
+venv/
+honda/
 .env
 
-__pycache__
+# Node
+node_modules/
 
-node_modules
+# VS Code
+.vscode/
 
-venv
+# OS Files
+.DS_Store
+Thumbs.db
 
-honda
+# Logs
+*.log
